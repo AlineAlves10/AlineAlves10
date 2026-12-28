@@ -88,16 +88,3 @@ Obrigada por visitar meu cantinho no GitHub! ♡
 
 <div align="center"> <img src="assets/cozy-tech.gif" alt="Cozy retro pixel art computer setup" width="60%" /> </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aline-alves-dev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/AlineAlves10" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:alves.aline@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
