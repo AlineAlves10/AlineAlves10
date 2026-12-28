@@ -63,26 +63,41 @@ Frontend
 
 ---
 
-📊 GitHub Stats
-
-<div align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=AlineAlves10&show_icons=true&hide_border=true&bg_color=fffaff&title_color=9277b5&icon_color=c58bb8&text_color=665b70" /><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlineAlves10&layout=compact&hide_border=true&bg_color=fffaff&title_color=9277b5&text_color=665b70" /></div>---
 
 💌 Let's connect | Vamos nos conectar
 
-<div align="center"><a href="https://github.com/AlineAlves10">
-<img src="https://img.shields.io/badge/GitHub-9277b5?style=for-the-badge&logo=github&logoColor=white" />
-</a><!-- Add your LinkedIn and email here --></div>---
+<div align="center">
+
+<a href="https://github.com/AlineAlves10" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-9277b5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/aline-alves-dev" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-a8c7d8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:alves.aline1177@gmail.com">
+  <img src="https://img.shields.io/badge/Email-f2b8c6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+</div>
 
 <div align="center">Thanks for visiting my little corner of GitHub!
 
 Obrigada por visitar meu cantinho no GitHub! ♡
 
-</div><!-- PIXEL ART FOOTER --><div align="center">
-<img src="assets/cozy-tech.gif" alt="Cozy retro pixel art computer setup" width="100%" />
-</div>
+<div align="center"> <img src="assets/cozy-tech.gif" alt="Cozy retro pixel art computer setup" width="60%" /> </div>
 
-<p align="left">
-<a href="https://www.linkedin.com/in/aline-alves-dev/" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="alinesors" /></a>
-<a href="https://github.com/AlineAlves10" target="_blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="alinesors" /></a>
-<a href = "mailto:alves.aline@gmail.com"><img align="center" src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</p><br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aline-alves-dev/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/AlineAlves10" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:alves.aline@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
